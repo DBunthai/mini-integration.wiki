@@ -1,0 +1,18 @@
+# 1. Mono CQRS
+Command and Query have been implemented in the same project. <br>
+When read/write databases are the same, this pattern should fit. <br>
+Example: The customer can register, read, edit their profile, and set preferences. <br>
+This is a simple one database type is enough. <br>
+
+![Mini Integration-CQRS - Evaluation](https://github.com/user-attachments/assets/121eea3a-4c5f-4e18-aae2-874efdf829c4)
+
+
+# 2. Distributed CQRS
+Command and Query have been implemented in the different projects. <br>
+When read/write databases are not the same, this pattern should fit. <br>
+Example: The customer can register, edit their profile, and set preferences, <br> 
+But there is a large report needs to be run, or <br>
+customer required to do the background in AML service that is needed a faster database such as MongoDB, <br>
+report related to the customer's relationship that needs GraphDB
+
+![Mini Integration-CQRS - Evaluation2](https://github.com/user-attachments/assets/b4d45d3d-93e8-4424-9dbf-9076029d7384)
