@@ -1,4 +1,9 @@
 # 1. Mono CQRS
+
+* simple scale
+* But, there is only 1 write database, and multiple read databases
+* high consistency
+
 Command and Query have been implemented in the same project. <br>
 When read/write databases are the same, this pattern should fit. <br>
 Example: The customer can register, read, edit their profile, and set preferences. <br>
@@ -8,6 +13,11 @@ This is a simple one database type is enough. <br>
 
 
 # 2. Distributed CQRS
+
+* Large and high scale
+* All involved databases are available for read/write
+* but eventually consistency
+
 Command and Query have been implemented in the different projects. <br>
 When read/write databases are not the same, this pattern should fit. <br>
 Example: The customer can register, edit their profile, and set preferences, <br> 
