@@ -9,7 +9,8 @@ When read/write databases are the same, this pattern should fit. <br>
 Example: The customer can register, read, edit their profile, and set preferences. <br>
 This is a simple one database type is enough. <br>
 
-![Mini Integration-CQRS - Evaluation](https://github.com/user-attachments/assets/121eea3a-4c5f-4e18-aae2-874efdf829c4)
+![Mini Integration-CQRS - Evaluation](https://github.com/user-attachments/assets/2886f067-785a-4f55-973e-92f0eabb0b45)
+
 
 
 # 2. Distributed CQRS (Eventually Consistency)
